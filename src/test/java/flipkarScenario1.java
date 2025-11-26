@@ -41,6 +41,7 @@ public class flipkarScenario1 {
 		  }
 		  }
 		  Assert.assertEquals(total, totalMobiles);
+		  System.out.println("done ");
 		 
 	}
 
